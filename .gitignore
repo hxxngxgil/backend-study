@@ -38,3 +38,6 @@ build/
 # Keep Gradle Wrapper jar
 !gradle/wrapper/gradle-wrapper.jar
 !**/gradle/wrapper/gradle-wrapper.jar
+
+# Querydsl generated files
+**/src/main/generated/
