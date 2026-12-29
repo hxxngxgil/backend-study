@@ -1,4 +1,4 @@
-package hello.springtx.peropagation;
+package hello.springtx.propagation;
 
 import jakarta.persistence.EntityManager;
 import lombok.RequiredArgsConstructor;

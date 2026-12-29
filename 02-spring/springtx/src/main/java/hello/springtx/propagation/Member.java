@@ -1,4 +1,4 @@
-package hello.springtx.peropagation;
+package hello.springtx.propagation;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
